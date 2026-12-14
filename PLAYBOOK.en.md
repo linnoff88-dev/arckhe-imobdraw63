@@ -18,7 +18,7 @@ In an empty directory, check that the tools are available and download the code.
 git --version
 node -v
 ffmpeg -version
-git clone https://github.com/inematds/imobdraw63.git
+git clone https://github.com/linnoff88-dev/arckhe-imobdraw63.git
 cd imobdraw63
 npm install --no-save playwright@1.64.0
 npx playwright install chromium

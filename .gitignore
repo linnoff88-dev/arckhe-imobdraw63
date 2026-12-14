@@ -1,6 +1,6 @@
 saida/
 node_modules/
 *.log
-*.png
+# *.png
 privado/
 !capa/capa.png

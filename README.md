@@ -1,14 +1,14 @@
 # ImobDraw63
 
-![ImobDraw63](guia/assets/banner.jpg)
+![ImobDraw63](capa/capa.png)
 
-[Estúdio](https://inematds.github.io/imobdraw63/) · [Guia](https://inematds.github.io/imobdraw63/guia/) · [Construir do zero](PLAYBOOK.md) · [Português](README.md) · [English](README.en.md) · [Español](README.es.md)
+[Estúdio](https://linnoff88-dev.github.io/arckhe-imobdraw63/) · [Guia](https://linnoff88-dev.github.io/arckhe-imobdraw63/guia/) · [Construir do zero](PLAYBOOK.md) · [Português](README.md) · [English](README.en.md) · [Español](README.es.md)
 
 ## O que é
 
 Transforme a ficha de um condomínio em um filme 3D vertical. No estúdio, edite os campos, escolha **Aplicar ficha** e clique em **Reproduzir**. Não exige cadastro. A prévia é silenciosa. Para gerar o MP4 com música, use o kit local.
 
-🎬 Vídeo: [Demonstração de 40 s](https://inematds.github.io/imobdraw63/guia/assets/demo.mp4) · [Apresentação do motor de 29 s](https://inematds.github.io/imobdraw63/guia/assets/promo.mp4)
+🎬 Vídeo: [Demonstração de 40 s](https://linnoff88-dev.github.io/arckhe-imobdraw63/guia/assets/demo.mp4) · [Apresentação do motor de 29 s](https://linnoff88-dev.github.io/arckhe-imobdraw63/guia/assets/promo.mp4)
 
 A Casa das Araucárias, o preço, o bairro e as plantas são fictícios. A arquitetura é um modelo editável. O mapa não usa geolocalização. A área é uma informação da ficha e não representa um desenho em escala. Os cômodos ilustram a diferença entre dois programas de uso. Para anúncios reais adapte o mapa, a arquitetura e os textos com dados verificados e imagens autorizadas. Mantenha a identificação de imagem ilustrativa.
 
@@ -17,7 +17,7 @@ A Casa das Araucárias, o preço, o bairro e as plantas são fictícios. A arqui
 1. 🧠 Baixe o projeto em um computador Linux com Git, Node 24 e FFmpeg com libx264. Abra o terminal e rode os comandos a seguir. O Playwright controla o navegador durante a gravação.
 
 ```bash
-git clone https://github.com/inematds/imobdraw63.git
+git clone https://github.com/linnoff88-dev/arckhe-imobdraw63.git
 cd imobdraw63
 npm install --no-save playwright@1.64.0
 npx playwright install chromium

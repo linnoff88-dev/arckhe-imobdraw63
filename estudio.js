@@ -363,7 +363,7 @@ function draw(time, ad = false) {
     ctx.fillStyle = "#091b1eea";
     ctx.fillRect(0, 1270, W, 650);
     label(ad ? "ImobDraw63" : f.preco, 1350, 68, gold);
-    label(ad ? "Grátis no inema.club" : f.contato, 1440, 55);
+    label(ad ? "Grátis no arckhe" : f.contato, 1440, 55);
     if (ad) label("direto na internet", 1500, 36, white, 400);
   } else if (ad)
     pill(
